@@ -1,0 +1,5 @@
+config,rank,trainable_params,trainable_pct,train_time_min,peak_vram_gb,eval_time_sec,gsm8k_accuracy,final_train_loss
+Zero-Shot Baseline,0,0,0.0,0.0,2.03,241.6,22.5,
+QLoRA (r=4),4,4616192,0.3,13.27,6.2,334.8,44.5,0.397
+QLoRA (r=16),16,18464768,1.18,13.24,7.25,377.9,44.0,0.3912
+QLoRA (r=64),64,73859072,4.57,13.46,8.68,380.6,44.5,0.3865

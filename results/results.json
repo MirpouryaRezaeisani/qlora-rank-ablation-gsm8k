@@ -1,0 +1,46 @@
+[
+  {
+    "config": "Zero-Shot Baseline",
+    "rank": 0,
+    "trainable_params": 0,
+    "trainable_pct": 0.0,
+    "train_time_min": 0.0,
+    "peak_vram_gb": 2.03,
+    "eval_time_sec": 241.6,
+    "gsm8k_accuracy": 22.5,
+    "final_train_loss": null
+  },
+  {
+    "config": "QLoRA (r=4)",
+    "rank": 4,
+    "trainable_params": 4616192,
+    "trainable_pct": 0.3,
+    "train_time_min": 13.27,
+    "peak_vram_gb": 6.2,
+    "eval_time_sec": 334.8,
+    "gsm8k_accuracy": 44.5,
+    "final_train_loss": 0.397
+  },
+  {
+    "config": "QLoRA (r=16)",
+    "rank": 16,
+    "trainable_params": 18464768,
+    "trainable_pct": 1.18,
+    "train_time_min": 13.24,
+    "peak_vram_gb": 7.25,
+    "eval_time_sec": 377.9,
+    "gsm8k_accuracy": 44.0,
+    "final_train_loss": 0.3912
+  },
+  {
+    "config": "QLoRA (r=64)",
+    "rank": 64,
+    "trainable_params": 73859072,
+    "trainable_pct": 4.57,
+    "train_time_min": 13.46,
+    "peak_vram_gb": 8.68,
+    "eval_time_sec": 380.6,
+    "gsm8k_accuracy": 44.5,
+    "final_train_loss": 0.3865
+  }
+]
